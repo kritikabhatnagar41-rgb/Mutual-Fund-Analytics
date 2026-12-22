@@ -1,0 +1,6 @@
+Bluestock Mutual Fund - Final Report
+1. Objective: Mutual Fund data ka EDA aur Risk Analysis
+2. EDA Findings: AUM double, SIP all-time high, Folio double
+3. Risk: VaR, CVaR, Sharpe se Small Cap sabse risky
+4. Dashboard: 4 Page Power BI Dashboard banaya
+5. Recommendation: Risk ke hisab se Top 3 Funds suggest kiye
